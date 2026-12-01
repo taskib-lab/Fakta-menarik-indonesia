@@ -146,10 +146,6 @@ body.mode-gelap .tombol-tema {
   color: black;
 }
 
-body.mode-gelap h1, body.mode-gelap h2 {
-  color: red;
-}
-
 body.mode-gelap, body.mode-gelap {
   background-color: black;
   color: white;
