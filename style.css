@@ -4,6 +4,7 @@ body {
   margin: 0;
   padding: 0;
   line-height: 1.6;
+  
 }
 
 .konten {
@@ -32,6 +33,7 @@ hl {
 h2 {
   color: darkred;
   padding: 5px;
+  font-weight: bold;
 }
 
 li {
@@ -46,7 +48,7 @@ img {
   border-radius: 15px;
 }
 
-.Sumber {
+.sumber {
   text-align: center;
 }
 
@@ -115,8 +117,40 @@ img {
 
 .copyright {
   text-align: center;
+  padding-top: 5px;
   padding-bottom: 15px;
   font-size: 13px;
-  color: #e0e0e0;
+  color: white;
   margin: 0;
+}
+
+.konten {
+  padding-top: 55px;
+}
+
+.tombol-tema {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  padding: 8px 12px;
+  font-size: 12px;
+  border: none;
+  border-radius: 45px;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+}
+
+body.mode-gelap .tombol-tema {
+  background-color: white;
+  color: black;
+}
+
+body.mode-gelap h1, body.mode-gelap h2 {
+  color: red;
+}
+
+body.mode-gelap, body.mode-gelap {
+  background-color: black;
+  color: white;
 }
