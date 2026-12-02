@@ -4,7 +4,6 @@ body {
   margin: 0;
   padding: 0;
   line-height: 1.6;
-  
 }
 
 .konten {
@@ -130,15 +129,20 @@ img {
 
 .tombol-tema {
   position: absolute;
-  top: 15px;
-  right: 15px;
-  padding: 8px 12px;
-  font-size: 12px;
+  top: 8px;
+  right: 30px;
+  padding: 12px 12px;
+  margin-bottom: 10px;
+  font-size: 20px;
   border: none;
-  border-radius: 45px;
+  border-radius: 20px;
   background-color: black;
   color: white;
   cursor: pointer;
+}
+
+body.mode-gelap .fakta, body.mode-gelap h2 {
+  color: red !important;
 }
 
 body.mode-gelap .tombol-tema {
@@ -149,4 +153,8 @@ body.mode-gelap .tombol-tema {
 body.mode-gelap, body.mode-gelap {
   background-color: black;
   color: white;
+}
+
+body.mode-gelap a {
+  color: steelblue;
 }

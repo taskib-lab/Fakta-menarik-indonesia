@@ -4,8 +4,8 @@ tombolTema.addEventListener("click", function () {
   document.body.classList.toggle("mode-gelap");
   
   if (document.body.classList.contains("mode-gelap")) {
-    tombolTema.textContent = "Terang";
+    tombolTema.textContent = "☀️";
   } else {
-    tombolTema.textContent = "Gelap";
+    tombolTema.textContent = "🌙";
   }
 });
