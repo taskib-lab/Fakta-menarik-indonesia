@@ -158,3 +158,31 @@ body.mode-gelap, body.mode-gelap {
 body.mode-gelap a {
   color: steelblue;
 }
+
+.tombol-atas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  bottom: -60px;
+  right: 20px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  background-color: #111;
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.tombol-atas.muncul {
+  bottom: 20px;
+}
+
+body.mode-gelap .tombol-atas {
+  background-color: white;
+  color: black;
+}
