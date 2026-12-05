@@ -170,7 +170,7 @@ body.mode-gelap a {
   height: 45px;
   border-radius: 50%;
   border: none;
-  background-color: #111;
+  background-color: darkred;
   color: white;
   font-size: 30px;
   font-weight: bold;
@@ -180,9 +180,4 @@ body.mode-gelap a {
 
 .tombol-atas.muncul {
   bottom: 20px;
-}
-
-body.mode-gelap .tombol-atas {
-  background-color: white;
-  color: black;
 }
