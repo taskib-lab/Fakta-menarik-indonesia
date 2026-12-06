@@ -20,9 +20,23 @@ tombolAtas.addEventListener("click", function () {
 });
 
 window.addEventListener("scroll", function () {
-  if (window.scrollY > 200) {
+  if (window.scrollY > 400) {
     tombolAtas.classList.add("muncul");
   } else {
     tombolAtas.classList.remove("muncul");
   }
+});
+
+const semuaAnimasi = document.querySelectorAll(".animasi");
+
+const pengamat = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("aktif");
+    }
+  });
+});
+
+semuaAnimasi.forEach((elemen) => {
+  pengamat.observe(elemen);
 });

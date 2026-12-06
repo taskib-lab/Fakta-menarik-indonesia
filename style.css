@@ -51,6 +51,10 @@ img {
   text-align: center;
 }
 
+a {
+  color: steelblue;
+}
+
 .sosmed {
   display: flex;
   gap: 12px;
@@ -180,4 +184,15 @@ body.mode-gelap a {
 
 .tombol-atas.muncul {
   bottom: 20px;
+}
+
+.animasi {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+
+.animasi.aktif {
+  opacity: 1;
+  transform: translateY(0);
 }
